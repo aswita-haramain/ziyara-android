@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle gold geometric frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,30h48v48h-48z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#D4A017" />
+    <!-- Stylized "Z" monogram representing ZiyaraID -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M37,39h34v6.5L47.5,63H71v6.5H37V63l23.5,-17.5H37V39z" />
+    <!-- Small gold diamond accent -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M54,20l5,5 -5,5 -5,-5z" />
+</vector>

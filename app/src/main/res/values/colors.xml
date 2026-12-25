@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold_primary">#C9961A</color>
+    <color name="gold_dark">#9E720F</color>
+    <color name="gold_soft">#FBF4E1</color>
+    <color name="slate_900">#0F172A</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="white">#FFFFFF</color>
+</resources>

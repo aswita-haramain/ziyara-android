@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_admin"
+        android:enabled="true"
+        android:icon="@drawable/ic_admin"
+        android:shortcutShortLabel="@string/shortcut_admin_short"
+        android:shortcutLongLabel="@string/shortcut_admin_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="id.ziyara.app"
+            android:targetClass="id.ziyara.app.MainActivity">
+            <extra
+                android:name="start_url"
+                android:value="https://www.ziyara.id/admin" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="open_home"
+        android:enabled="true"
+        android:icon="@drawable/ic_home"
+        android:shortcutShortLabel="@string/shortcut_home_short"
+        android:shortcutLongLabel="@string/shortcut_home_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="id.ziyara.app"
+            android:targetClass="id.ziyara.app.MainActivity">
+            <extra
+                android:name="start_url"
+                android:value="https://www.ziyara.id/" />
+        </intent>
+    </shortcut>
+</shortcuts>
